@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Editar Carro</title>
+</head>
+<body>
+  <form action="/lab10/atualizar_carro/<%= carro._id %>" method="POST">
+    <h2>Editar Carro</h2>
+
+    <label>Marca:</label>
+    <input type="text" name="marca" value="<%= carro.marca %>" required>
+
+    <label>Modelo:</label>
+    <input type="text" name="modelo" value="<%= carro.modelo %>" required>
+
+    <label>Ano:</label>
+    <input type="number" name="ano" value="<%= carro.ano %>" required>
+
+    <label>Quantidade disponível:</label>
+    <input type="number" name="qtde_disponivel" value="<%= carro.qtde_disponivel %>" required>
+
+    <button type="submit">Salvar alterações</button>
+  </form>
+</body>
+</html>
